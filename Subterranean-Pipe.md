@@ -1,0 +1,1 @@
+This is the pipe counterpart to the s. belt. The pipe is capable of traveling up to 250 tiles underground, but will charge the player pipes based on distance. These pipes will be refunded in an appearing nearby wooden chest on breaking the pair.
