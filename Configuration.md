@@ -17,10 +17,6 @@ Change this to false if you'd like to not get the belts back when you break the 
 
 Change this to false if pipes should not be refunded.
 
-* SHOULD_REFUND_IF_DESTROYED - DEFAULT (boolean): true
-
-Change this to false if belts and pipes should not be refunded when the pair is broken by damage.
-
 * BELT_REFUND_MULTIPLIER - DEFAULT (floating point): 1.0
 
 Change this if you'd like to change what percentage of belts get returned when breaking the pair of belts. 0 means no belts, 0.5 means 50% of belts used, 2 for twice the amount used, etc. Overridden if SHOULD_REFUND_BELTS is false.
